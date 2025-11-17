@@ -1,0 +1,22 @@
+{
+  "Simple_CNN": {
+    "test_accuracy": 0.05999999865889549,
+    "test_top5_accuracy": 0.19200000166893005,
+    "test_loss": 4.617822170257568
+  },
+  "Deep_CNN": {
+    "test_accuracy": 0.17599999904632568,
+    "test_top5_accuracy": 0.46000000834465027,
+    "test_loss": 4.322548866271973
+  },
+  "ResNet_Style": {
+    "test_accuracy": 0.0820000022649765,
+    "test_top5_accuracy": 0.2280000001192093,
+    "test_loss": 4.740339756011963
+  },
+  "Wide_CNN": {
+    "test_accuracy": 0.05000000074505806,
+    "test_top5_accuracy": 0.16599999368190765,
+    "test_loss": 4.770141124725342
+  }
+}
